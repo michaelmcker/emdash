@@ -1,5 +1,13 @@
 # @emdash-cms/cache-demo-site
 
+## 0.0.3
+
+### Patch Changes
+
+- Updated dependencies [[`1f0f6f2`](https://github.com/emdash-cms/emdash/commit/1f0f6f2507d026f2b5c60c254432bfc327b3474f), [`cf1edae`](https://github.com/emdash-cms/emdash/commit/cf1edae6ac3e5cd8c72fd43a09bb80bae5cc8031)]:
+  - emdash@0.7.1
+  - @emdash-cms/cloudflare@0.7.1
+
 ## 0.0.2
 
 ### Patch Changes

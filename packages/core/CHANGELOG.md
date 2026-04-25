@@ -1,5 +1,18 @@
 # emdash
 
+## 0.7.1
+
+### Patch Changes
+
+- [#757](https://github.com/emdash-cms/emdash/pull/757) [`1f0f6f2`](https://github.com/emdash-cms/emdash/commit/1f0f6f2507d026f2b5c60c254432bfc327b3474f) Thanks [@ascorbic](https://github.com/ascorbic)! - Removes two redundant in-scope database queries from the FTS verify-and-repair path. The inner block re-fetched searchable fields and search config that were already loaded in the outer scope of the same method. No behavior change.
+
+- [#734](https://github.com/emdash-cms/emdash/pull/734) [`cf1edae`](https://github.com/emdash-cms/emdash/commit/cf1edae6ac3e5cd8c72fd43a09bb80bae5cc8031) Thanks [@huckabarry](https://github.com/huckabarry)! - Preserve clearer error logging and run sandboxed `after()` content hook tasks in parallel when deferred plugin hooks execute after save and publish.
+
+- Updated dependencies []:
+  - @emdash-cms/admin@0.7.1
+  - @emdash-cms/auth@0.7.1
+  - @emdash-cms/gutenberg-to-portable-text@0.7.1
+
 ## 0.7.0
 
 ### Minor Changes
